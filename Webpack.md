@@ -1,3 +1,6 @@
+## Babel
+* [Runtime transform](http://babeljs.io/docs/plugins/transform-runtime/)
+
 ## Code Splitting
 * [Code Splitting](https://webpack.js.org/guides/code-splitting/)
 * [Lazy Loading](https://webpack.js.org/guides/lazy-loading/)
